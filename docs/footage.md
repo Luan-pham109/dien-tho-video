@@ -22,4 +22,4 @@
 
 **Không nên dùng:** a16, DJI_0983 (có biển trung tâm bảo trợ xã hội, không liên quan nội dung).
 
-**Không thấy trong Drive:** hồ Cây Sung, hồ Láng Nhớt, rừng, vườn cây trái, cụm công nghiệp Diên Thọ, cao tốc.
+**Không thấy trong Drive:** hồ Cây Sung, hồ Láng Nhớt, rừng, vườn cây trái, cụm công nghiệp Diên Thọ, cao tốc. Xem thêm [footage-youtube.md](footage-youtube.md), có cảnh hồ, nút giao và rừng.

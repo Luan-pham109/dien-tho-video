@@ -12,7 +12,7 @@ Lấy từ file `other sources.txt`. Khung nào thiếu hình thì tìm ở đâ
 | YouTube - Nhịp Sống Diên Thọ | Tổng kết Đảng Uỷ Chuẩn | [Xem](https://www.youtube.com/watch?v=Uk4llbFWWE0) |
 | Kênh YouTube Nhịp Sống Diên Thọ | Cả kênh | [Mở kênh](https://youtube.com/@nhipsongdientho) |
 
-Các nguồn trên **đã được cấp quyền dùng** (Luan xác nhận 23/12/2026). Cột nội dung của video là tiêu đề trên YouTube, chưa xem chi tiết. Nên lấy file gốc từ chủ kênh nếu có, để hình nét hơn bản trên YouTube.
+Các nguồn trên **đã được cấp quyền dùng** (Luan xác nhận 23/12/2026). Cột nội dung của video là tiêu đề trên YouTube, nhãn từng cảnh xem ở [footage-youtube.md](footage-youtube.md). Nên lấy file gốc từ chủ kênh nếu có, để hình nét hơn bản trên YouTube.
 
 ## Nguồn tải ngoài
 
