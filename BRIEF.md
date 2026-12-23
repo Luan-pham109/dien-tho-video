@@ -83,7 +83,7 @@ Tên file trong `cutout/`: `land` sử dụng đất, `zones` 3 vùng, `z1` `z2`
 
 - Flycam: [folder Drive](https://drive.google.com/drive/folders/1cIahs2UsZGnHrhvjJVLPkCwm6oN4nVuG). Danh sách clip nên dùng: [docs/footage.md](docs/footage.md).
 - File gốc (Word kịch bản, PowerPoint 25 slide, Word thuyết minh, voice gốc): Luan giữ, **chưa có link chung cho team**.
-- Video tham khảo khách gửi, chưa ai xem để ghi chú: [1](https://youtu.be/wwO5JgCMTGA), [2](https://www.youtube.com/watch?v=MyGuiXqHV6Q), [3](https://www.youtube.com/watch?v=Uk4llbFWWE0), [kênh Nhịp sống Diên Thọ](https://youtube.com/@nhipsongdientho).
+- Tất cả link nguồn (Drive, YouTube): [docs/nguon-tu-lieu.md](docs/nguon-tu-lieu.md).
 
 **Còn thiếu**
 
