@@ -1,0 +1,11 @@
+node_modules/
+out/
+dist/
+.DS_Store
+.env*
+# Footage và bản render để trên Drive, không đưa vào repo
+public/footage/
+*.mp4
+*.mov
+*.MP4
+*.MOV

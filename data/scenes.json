@@ -1,0 +1,794 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationSeconds": 640,
+ "audio": "assets/audio/voice-cut.mp3",
+ "status": "storyboard v2, chờ duyệt",
+ "scenes": [
+  {
+   "scene": 1,
+   "title": "Mở đầu - vị trí và mục tiêu",
+   "start": 0,
+   "end": 55,
+   "shots": [
+    {
+     "id": "1.1",
+     "start": 0,
+     "end": 11,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "Diên Thọ nằm trên hành lang kinh tế Đông - Tây...",
+     "onScreenText": [
+      "DIÊN THỌ",
+      "Trên hành lang kinh tế Đông - Tây"
+     ],
+     "motion": "Flycam bay tới dọc trục đường, tên xã hiện ở giây 2.",
+     "source": "a1, a3",
+     "needsConfirmation": false
+    },
+    {
+     "id": "1.2",
+     "start": 11,
+     "end": 17,
+     "type": "map",
+     "map": "assets/maps/cutout/road.png",
+     "voiceCue": "...gần cao tốc Vân Phong - Nha Trang và Quốc lộ 27C",
+     "onScreenText": [
+      "KẾT NỐI LIÊN VÙNG",
+      "Cao tốc Vân Phong - Nha Trang",
+      "Quốc lộ 27C"
+     ],
+     "motion": "Viền xã vẽ sáng dần trên nền tối, 2 tuyến chạy sáng.",
+     "source": "Slide 19, vẽ lại tuyến",
+     "needsConfirmation": false
+    },
+    {
+     "id": "1.3",
+     "start": 17,
+     "end": 24,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "...đồng bằng ven sông Cái, vùng gò đồi, hệ thống hồ, rừng",
+     "onScreenText": [
+      "Sông Cái - gò đồi - hồ - rừng"
+     ],
+     "motion": "3 cảnh cắt nhanh: sông, đồng, đồi.",
+     "source": "a55, a60, a41 + minh họa hồ, rừng",
+     "needsConfirmation": false
+    },
+    {
+     "id": "1.4",
+     "start": 24,
+     "end": 38,
+     "type": "map",
+     "map": "assets/maps/cutout/master.png",
+     "voiceCue": "Quy hoạch chung xã được lập với mục tiêu tổ chức lại không gian...",
+     "onScreenText": [
+      "QUY HOẠCH CHUNG ĐẾN NĂM 2050",
+      "Tỷ lệ 1/10.000",
+      "Công nghiệp",
+      "Nông - lâm nghiệp hàng hóa",
+      "Thương mại - dịch vụ",
+      "Du lịch sinh thái, cộng đồng"
+     ],
+     "motion": "Bản đồ tổng thể hiện từ hạt sáng, 4 mục tiêu lên theo lời.",
+     "source": "Slide 1",
+     "needsConfirmation": false
+    },
+    {
+     "id": "1.5",
+     "start": 38,
+     "end": 55,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "Đích đến là một Diên Thọ phát triển xanh, bền vững...",
+     "onScreenText": [
+      "Phát triển xanh, bền vững",
+      "Nâng cao chất lượng sống của người dân"
+     ],
+     "motion": "Flycam lùi xa trên cánh đồng.",
+     "source": "a20, a37",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "title": "Phạm vi, diện tích, dân số",
+   "start": 55,
+   "end": 102,
+   "shots": [
+    {
+     "id": "2.1",
+     "start": 55,
+     "end": 65,
+     "type": "map",
+     "map": "assets/maps/cutout/land.png",
+     "voiceCue": "...hợp nhất diện tích tự nhiên của ba xã",
+     "onScreenText": [
+      "Diên Thọ + Diên Tân + Diên Phước"
+     ],
+     "motion": "Bản đồ xã hiện lên từ viền sáng, tên 3 xã cũ nhập làm một.",
+     "source": "Slide 9",
+     "needsConfirmation": false
+    },
+    {
+     "id": "2.2",
+     "start": 65,
+     "end": 77,
+     "type": "map",
+     "map": "assets/maps/cutout/land.png",
+     "voiceCue": "Phía Bắc giáp xã Diên Lâm, phía Nam giáp Suối Dầu...",
+     "onScreenText": [
+      "BẮC: Diên Lâm",
+      "NAM: Suối Dầu",
+      "TÂY: Khánh Vĩnh",
+      "ĐÔNG: Diên Lạc",
+      "Suối Hiệp",
+      "7.363,01 ha"
+     ],
+     "motion": "Đọc tới đâu, tên xã giáp ranh hiện ra đúng hướng đó.",
+     "source": "Slide 9 + chữ",
+     "needsConfirmation": false
+    },
+    {
+     "id": "2.3",
+     "start": 77,
+     "end": 88,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Dân số hiện trạng 17.111 người... năm 2050 khoảng 30.000 người",
+     "onScreenText": [
+      "DÂN SỐ (NGƯỜI)",
+      "2025",
+      "17.111",
+      "2040",
+      "24.000",
+      "2050",
+      "30.000"
+     ],
+     "motion": "3 cột mọc theo từng con số được đọc.",
+     "source": "Đồ họa",
+     "needsConfirmation": false
+    },
+    {
+     "id": "2.4",
+     "start": 88,
+     "end": 102,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "Phát triển theo hướng tăng tỷ trọng công nghiệp...",
+     "onScreenText": [
+      "Tăng tỷ trọng công nghiệp - dịch vụ",
+      "Hiện đại hóa nông nghiệp"
+     ],
+     "motion": "Chợ, phố, đồng ruộng cắt theo nhịp lời.",
+     "source": "a7, a4, a39",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "title": "Sử dụng đất đến năm 2050",
+   "start": 102,
+   "end": 187,
+   "shots": [
+    {
+     "id": "3.1",
+     "start": 102,
+     "end": 123,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Đất nông nghiệp còn khoảng 4.152,62 héc-ta, chiếm 56,4%...",
+     "onScreenText": [
+      "CƠ CẤU SỬ DỤNG ĐẤT 2050",
+      "56,4%",
+      "Nông nghiệp - 4.152,62 ha",
+      "37,03%",
+      "Xây dựng - 2.726,71 ha",
+      "6,57%",
+      "Đất khác - 483,68 ha"
+     ],
+     "motion": "Vòng tròn vẽ dần, mỗi phần sáng khi được đọc.",
+     "source": "Đồ họa",
+     "needsConfirmation": false
+    },
+    {
+     "id": "3.2",
+     "start": 123,
+     "end": 140,
+     "type": "map",
+     "map": "assets/maps/cutout/land.png",
+     "voiceCue": "Đất lâm nghiệp khoảng 3.032,50 héc-ta...",
+     "onScreenText": [
+      "ĐẤT LÂM NGHIỆP",
+      "3.032,50 ha:",
+      "SẢN XUẤT NÔNG NGHIỆP",
+      "1.120,12 ha:",
+      "Trong đó đất lúa: 276,21 ha"
+     ],
+     "motion": "Vùng rừng rồi vùng lúa sáng lên, số chạy.",
+     "source": "Slide 9 + a73",
+     "needsConfirmation": false
+    },
+    {
+     "id": "3.3",
+     "start": 140,
+     "end": 153,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "Không gian đồng bằng ven sông Cái với ruộng lúa, vườn cây...",
+     "onScreenText": [
+      "Nông - lâm nghiệp hàng hóa",
+      "Sản xuất sạch, liên kết tiêu thụ"
+     ],
+     "motion": "Ruộng, vườn cây trái, rừng cắt nhanh. Cây trái dùng hình gần giống.",
+     "source": "a35, a73 + minh họa cây trái, rừng",
+     "needsConfirmation": false
+    },
+    {
+     "id": "3.4",
+     "start": 153,
+     "end": 178,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Đối với đất xây dựng, quy hoạch bố trí khoảng 672,90 héc-ta cho khu dân cư...",
+     "onScreenText": [
+      "ĐẤT XÂY DỰNG 2050 (HA)",
+      "Khu dân cư",
+      "672,90",
+      "Hạ tầng kỹ thuật",
+      "485,05",
+      "Dịch vụ, du lịch",
+      "463,92",
+      "Công nghiệp, TTCN",
+      "399,51",
+      "Cây xanh, TDTT",
+      "59,46",
+      "Công cộng",
+      "48,25",
+      "6 nhóm chính, chiếm 2.129,09",
+      "2.726,71 ha"
+     ],
+     "motion": "Thanh mọc theo thứ tự lời đọc. 463,92 ha lệch thuyết minh (444,97).",
+     "source": "Đồ họa",
+     "needsConfirmation": true
+    },
+    {
+     "id": "3.5",
+     "start": 178,
+     "end": 187,
+     "type": "map",
+     "map": "assets/maps/cutout/land.png",
+     "voiceCue": "Cơ cấu này thể hiện định hướng chuyển dịch kinh tế...",
+     "onScreenText": [
+      "CHUYỂN DỊCH KINH TẾ",
+      "Vẫn giữ tỷ trọng lớn",
+      "56,4 %:",
+      "đất nông, lâm nghiệp"
+     ],
+     "motion": "Mảng xanh trên bản đồ sáng nhịp nhẹ, xen flycam đồng.",
+     "source": "Slide 9 + a38",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "title": "Ba vùng chức năng",
+   "start": 187,
+   "end": 335,
+   "shots": [
+    {
+     "id": "4.1",
+     "start": 187,
+     "end": 203,
+     "type": "map",
+     "map": "assets/maps/cutout/zones.png",
+     "voiceCue": "Không gian phát triển được tổ chức thành ba vùng chức năng...",
+     "onScreenText": [
+      "3 VÙNG CHỨC NĂNG",
+      "1. Hành chính, dịch vụ, dân cư",
+      "2. Công nghiệp, du lịch, hạ tầng",
+      "3. Sinh thái, nông - lâm nghiệp"
+     ],
+     "motion": "Từng vùng sáng lên khi được gọi tên.",
+     "source": "Slide 11",
+     "needsConfirmation": false
+    },
+    {
+     "id": "4.2",
+     "start": 203,
+     "end": 218,
+     "type": "map",
+     "map": "assets/maps/cutout/z1.png",
+     "voiceCue": "Vùng 1 có diện tích khoảng 1.032,29 héc-ta...",
+     "onScreenText": [
+      "VÙNG 1",
+      "1.032,29 ha:",
+      "Dân số: 12.244 người",
+      "2050: 19.100 người"
+     ],
+     "motion": "Bản đồ phóng vào vùng 1, số chạy.",
+     "source": "Slide 12",
+     "needsConfirmation": false
+    },
+    {
+     "id": "4.3",
+     "start": 218,
+     "end": 241,
+     "type": "map",
+     "map": "assets/maps/cutout/z1.png",
+     "voiceCue": "Trọng tâm là xây dựng trung tâm hành chính mới...",
+     "onScreenText": [
+      "TRUNG TÂM HÀNH CHÍNH MỚI",
+      "Công trình công cộng",
+      "Chỉnh trang khu dân cư",
+      "Thương mại dọc QL27C"
+     ],
+     "motion": "Từng khu sáng lên theo lời, xen flycam trung tâm.",
+     "source": "Slide 12 + a77, a28",
+     "needsConfirmation": false
+    },
+    {
+     "id": "4.4",
+     "start": 241,
+     "end": 252,
+     "type": "map",
+     "map": "assets/maps/cutout/z2.png",
+     "voiceCue": "Vùng 2 - phát triển công nghiệp, du lịch và đầu mối hạ tầng...",
+     "onScreenText": [
+      "VÙNG 2",
+      "2.473,88 ha:",
+      "Dân số: 2.801 người",
+      "2050: 6.400 người"
+     ],
+     "motion": "Bản đồ trượt sang vùng 2, số chạy.",
+     "source": "Slide 14",
+     "needsConfirmation": false
+    },
+    {
+     "id": "4.5",
+     "start": 252,
+     "end": 281,
+     "type": "map",
+     "map": "assets/maps/cutout/z2.png",
+     "voiceCue": "Cụm công nghiệp Diên Thọ đang được triển khai...",
+     "onScreenText": [
+      "ĐẦU MỐI VÙNG 2",
+      "Cụm công nghiệp Diên Thọ",
+      "Depot đường sắt đô thị",
+      "Trạm xử lý nước thải"
+     ],
+     "motion": "3 điểm nhấp nháy trên bản đồ theo lời.",
+     "source": "Slide 14 + chữ",
+     "needsConfirmation": false
+    },
+    {
+     "id": "4.6",
+     "start": 281,
+     "end": 296,
+     "type": "map",
+     "map": "assets/maps/cutout/z3.png",
+     "voiceCue": "Vùng 3 - khu vực đồi núi phát triển du lịch sinh thái...",
+     "onScreenText": [
+      "VÙNG 3",
+      "3.856,84 ha:",
+      "Dân số: 2.066 người",
+      "2050: 4.500 người"
+     ],
+     "motion": "Bản đồ trượt xuống vùng 3, số chạy.",
+     "source": "Slide 17",
+     "needsConfirmation": false
+    },
+    {
+     "id": "4.7",
+     "start": 296,
+     "end": 320,
+     "type": "map",
+     "map": "assets/maps/cutout/z3.png",
+     "voiceCue": "...gắn với hồ Cây Sung, hồ Láng Nhớt; du lịch cộng đồng...",
+     "onScreenText": [
+      "DU LỊCH SINH THÁI",
+      "Hồ Cây Sung",
+      "Hồ Láng Nhớt",
+      "Du lịch vườn, làng nghề",
+      "Làng Việt - Nga (dự án đề xuất)"
+     ],
+     "motion": "Hai hồ lấp lánh. Làng Việt - Nga ghi rõ là đề xuất.",
+     "source": "Slide 17 + minh họa vườn cây",
+     "needsConfirmation": false
+    },
+    {
+     "id": "4.8",
+     "start": 320,
+     "end": 335,
+     "type": "map",
+     "map": "assets/maps/cutout/zones.png",
+     "voiceCue": "Ba vùng chức năng được kết nối trong tổng thể chung...",
+     "onScreenText": [
+      "BA VÙNG, MỘT TỔNG THỂ",
+      "Công nghiệp, dịch vụ: động lực",
+      "Nông - lâm nghiệp: nền tảng",
+      "Du lịch: hướng mới"
+     ],
+     "motion": "3 vùng cùng sáng, đường nối chạy giữa các vùng.",
+     "source": "Slide 11",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "title": "Hạ tầng xã hội, văn hóa",
+   "start": 335,
+   "end": 409,
+   "shots": [
+    {
+     "id": "5.1",
+     "start": 335,
+     "end": 365,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Quỹ đất công cộng khoảng 48,25 héc-ta...",
+     "onScreenText": [
+      "ĐẤT CÔNG CỘNG 48,25 HA - TRONG ĐÓ",
+      "Giáo dục",
+      "12,91 ha",
+      "Y tế",
+      "8,39 ha",
+      "Văn hóa",
+      "4,35 ha",
+      "Cây xanh, thể dục thể thao (tính riêng): 59,46 ha"
+     ],
+     "motion": "Mở bằng cảnh trường, trạm y tế rồi vào biểu đồ.",
+     "source": "a9, a14, a21 + đồ họa",
+     "needsConfirmation": false
+    },
+    {
+     "id": "5.2",
+     "start": 365,
+     "end": 374,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "Định hướng không chỉ là bổ sung thiết chế...",
+     "onScreenText": [
+      "Thiết chế văn hóa cơ sở",
+      "Nhà văn hóa thôn Phò Thiện"
+     ],
+     "motion": "Flycam hạ thấp trước nhà văn hóa.",
+     "source": "a42, a33. Tên có trong thuyết minh",
+     "needsConfirmation": false
+    },
+    {
+     "id": "5.3",
+     "start": 374,
+     "end": 389,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "...bảo tồn, cải tạo các công trình tôn giáo, tín ngưỡng...",
+     "onScreenText": [
+      "Giữ gìn di tích, tín ngưỡng",
+      "Chỉ ghi tên khi đã xác minh"
+     ],
+     "motion": "Cổng đình, mái ngói, cận chi tiết.",
+     "source": "a58, a70, a71. Đình An Định không có trong danh mục",
+     "needsConfirmation": true
+    },
+    {
+     "id": "5.4",
+     "start": 389,
+     "end": 398,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "Kiến trúc khu dân cư hài hòa với cảnh quan...",
+     "onScreenText": [
+      "Nhà vườn, mật độ thấp, mảng xanh"
+     ],
+     "motion": "Flycam trên xóm vườn.",
+     "source": "a72, a75",
+     "needsConfirmation": false
+    },
+    {
+     "id": "5.5",
+     "start": 398,
+     "end": 409,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "...giá trị văn hóa, tín ngưỡng được gìn giữ song hành với phát triển",
+     "onScreenText": [
+      "Văn hóa là nguồn lực du lịch"
+     ],
+     "motion": "Cận hoa sen, chuyển sang cảnh thôn.",
+     "source": "a62, a63, a64",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "title": "Giao thông, cao độ nền, thoát nước mưa",
+   "start": 409,
+   "end": 482,
+   "shots": [
+    {
+     "id": "6.1",
+     "start": 409,
+     "end": 437,
+     "type": "map",
+     "map": "assets/maps/cutout/road.png",
+     "voiceCue": "Cao tốc Vân Phong - Nha Trang định hướng 6 làn xe...",
+     "onScreenText": [
+      "GIAO THÔNG ĐỐI NGOẠI",
+      "CT.01: 6 làn xe",
+      "CT.25: 4 làn xe, sau 2030",
+      "QL27C: lộ giới 60 m",
+      "ĐT.653: 30 m"
+     ],
+     "motion": "Từng tuyến tự vẽ trên bản đồ khi được đọc.",
+     "source": "Slide 19, vẽ lại tuyến",
+     "needsConfirmation": false
+    },
+    {
+     "id": "6.2",
+     "start": 437,
+     "end": 447,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Các tuyến đường chính lộ giới từ 24 đến 30 mét...",
+     "onScreenText": [
+      "LỘ GIỚI ĐƯỜNG TRONG KHU VỰC",
+      "Đường chính: 24 - 30 m Đường khu vực, phân khu vực: 13,5 - 20 m"
+     ],
+     "motion": "Mặt đường mở rộng ngang theo số.",
+     "source": "Đồ họa",
+     "needsConfirmation": false
+    },
+    {
+     "id": "6.3",
+     "start": 447,
+     "end": 454,
+     "type": "map",
+     "map": "assets/maps/cutout/road.png",
+     "voiceCue": "Đề xuất xây dựng hai cầu mới qua sông Cái...",
+     "onScreenText": [
+      "CÔNG TRÌNH MỚI",
+      "2 cầu qua sông Cái:",
+      "1 depot:",
+      "Bến thuyền trên sông Cái"
+     ],
+     "motion": "Các biểu tượng hiện trên bản đồ, xen flycam sông.",
+     "source": "Slide 19 + a55. Cần vị trí 2 cầu, bến thuyền",
+     "needsConfirmation": false
+    },
+    {
+     "id": "6.4",
+     "start": 454,
+     "end": 474,
+     "type": "map",
+     "map": "assets/maps/cutout/elev.png",
+     "voiceCue": "Không gian mở, công viên và mặt nước hạn chế tôn nền...",
+     "onScreenText": [
+      "CAO ĐỘ NỀN",
+      "Công viên, mặt nước: hạn chế tôn nền",
+      "Đồi núi: giữ địa hình tự nhiên"
+     ],
+     "motion": "Bản đồ cao độ loang màu từ thấp lên cao.",
+     "source": "Hình trong thuyết minh + a40",
+     "needsConfirmation": false
+    },
+    {
+     "id": "6.5",
+     "start": 474,
+     "end": 482,
+     "type": "map",
+     "map": "assets/maps/cutout/basin.png",
+     "voiceCue": "Phía Bắc thoát về sông Cái; phía Nam về suối Cây Sung",
+     "onScreenText": [
+      "2 LƯU VỰC THOÁT NƯỚC MƯA",
+      "Bắc: về sông Cái",
+      "Nam: về suối Cây Sung"
+     ],
+     "motion": "Dòng nước chạy theo hai hướng.",
+     "source": "Slide 20",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "title": "Cấp nước, cấp điện",
+   "start": 482,
+   "end": 535,
+   "shots": [
+    {
+     "id": "7.1",
+     "start": 482,
+     "end": 498,
+     "type": "map",
+     "map": "assets/maps/cutout/water.png",
+     "voiceCue": "Nhu cầu cấp nước đến năm 2050 khoảng 17.000 mét khối...",
+     "onScreenText": [
+      "NHU CẦU NƯỚC 2050",
+      "17.000 m³/ngày:",
+      "Cấp từ các nhà máy trong khu vực"
+     ],
+     "motion": "Mạng ống sáng dần trên bản đồ.",
+     "source": "Slide 21",
+     "needsConfirmation": false
+    },
+    {
+     "id": "7.2",
+     "start": 498,
+     "end": 515,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Nhà máy nước Sơn Thạnh hiện có công suất 25.000...",
+     "onScreenText": [
+      "NHÀ MÁY NƯỚC (NGHÌN M³/NGÀY)",
+      "Sơn Thạnh, nay",
+      "25",
+      "Sơn Thạnh, dài hạn",
+      "180 - 210",
+      "Sông Cái, đề xuất",
+      "30 - 50"
+     ],
+     "motion": "Cột mọc. Số hiện nay lệch thuyết minh (có chỗ 50.000).",
+     "source": "a57 + đồ họa",
+     "needsConfirmation": true
+    },
+    {
+     "id": "7.3",
+     "start": 515,
+     "end": 535,
+     "type": "map",
+     "map": "assets/maps/cutout/power.png",
+     "voiceCue": "Nhu cầu cấp điện đến năm 2050 khoảng 110.000 KVA...",
+     "onScreenText": [
+      "NHU CẦU ĐIỆN 2050",
+      "110.000 KVA:",
+      "Trạm 500 kV Diên Khánh",
+      "Trạm 110 kV Diên Thọ, Diên Tân, Diên Khánh"
+     ],
+     "motion": "Tuyến điện chạy sáng, trạm bật theo lời.",
+     "source": "Slide 22",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "title": "Nước thải, rác, nghĩa trang, viễn thông",
+   "start": 535,
+   "end": 596,
+   "shots": [
+    {
+     "id": "8.1",
+     "start": 535,
+     "end": 561,
+     "type": "map",
+     "map": "assets/maps/cutout/waste.png",
+     "voiceCue": "Tổng nhu cầu thoát nước thải khoảng 14.000 mét khối...",
+     "onScreenText": [
+      "NƯỚC THẢI",
+      "14.000 m³/ngày:",
+      "Trung tâm: trạm 5.000",
+      "Đông Bắc: trạm 03, 10.000"
+     ],
+     "motion": "Dòng gom về 2 trạm trên bản đồ.",
+     "source": "Slide 23",
+     "needsConfirmation": false
+    },
+    {
+     "id": "8.2",
+     "start": 561,
+     "end": 574,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Lượng chất thải rắn sinh hoạt dự báo khoảng 27 tấn mỗi ngày...",
+     "onScreenText": [
+      "CHẤT THẢI RẮN SINH HOẠT",
+      "27 tấn/ngày",
+      "Trước mắt: khu xử lý hiện có",
+      "Lâu dài: nhà máy điện rác Khánh Hòa, xã Suối Dầu"
+     ],
+     "motion": "Số chạy, 2 bước hiện theo lời. Thuyết minh ghi 32 tấn.",
+     "source": "Đồ họa",
+     "needsConfirmation": true
+    },
+    {
+     "id": "8.3",
+     "start": 574,
+     "end": 582,
+     "type": "map",
+     "map": "assets/maps/cutout/waste.png",
+     "voiceCue": "Nhu cầu đất nghĩa trang đến năm 2050 khoảng 1,2 héc-ta...",
+     "onScreenText": [
+      "NGHĨA TRANG",
+      "Nhu cầu đất",
+      "1,2 ha:",
+      "Nghĩa trang Diên Thọ khoảng 10 ha"
+     ],
+     "motion": "Điểm NT sáng trên bản đồ, hình tĩnh.",
+     "source": "Slide 23",
+     "needsConfirmation": false
+    },
+    {
+     "id": "8.4",
+     "start": 582,
+     "end": 596,
+     "type": "map",
+     "map": "assets/maps/cutout/tel.png",
+     "voiceCue": "Mở rộng cáp quang, xây dựng trạm vệ tinh Diên Thọ...",
+     "onScreenText": [
+      "VIỄN THÔNG",
+      "21.000 thuê bao:",
+      "Trạm vệ tinh Diên Thọ",
+      "Ngầm hóa mạng cáp"
+     ],
+     "motion": "Tuyến cáp chạy sáng, trạm phát sóng nhấp nháy.",
+     "source": "Slide 24",
+     "needsConfirmation": false
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "title": "Kết",
+   "start": 596,
+   "end": 640,
+   "shots": [
+    {
+     "id": "9.1",
+     "start": 596,
+     "end": 614,
+     "type": "map",
+     "map": "assets/maps/cutout/master.png",
+     "voiceCue": "...định hình hướng phát triển dựa trên những lợi thế riêng",
+     "onScreenText": [
+      "LỢI THẾ RIÊNG",
+      "Vị trí kết nối liên vùng",
+      "Quỹ đất sản xuất",
+      "Cảnh quan sông, hồ, đồi núi",
+      "Văn hóa bản địa"
+     ],
+     "motion": "Bản đồ tổng thể lấp lánh, 4 lợi thế hiện theo lời.",
+     "source": "Slide 1",
+     "needsConfirmation": false
+    },
+    {
+     "id": "9.2",
+     "start": 614,
+     "end": 629,
+     "type": "footage",
+     "map": null,
+     "voiceCue": "Diên Thọ hướng đến phát triển công nghiệp, thương mại...",
+     "onScreenText": [
+      "Bảo tồn di tích, giữ bản sắc",
+      "Nâng chất lượng hạ tầng và đời sống"
+     ],
+     "motion": "Cắt nhanh 5-6 cảnh đẹp nhất.",
+     "source": "a60, a78, a75, a1",
+     "needsConfirmation": false
+    },
+    {
+     "id": "9.3",
+     "start": 629,
+     "end": 640,
+     "type": "graphic",
+     "map": null,
+     "voiceCue": "Mục tiêu dài hạn là xây dựng xã hiện đại, xanh...",
+     "onScreenText": [
+      "QUY HOẠCH CHUNG XÃ DIÊN THỌ",
+      "Tỉnh Khánh Hòa - đến năm 2050"
+     ],
+     "motion": "Tên đồ án giữ 4 giây sau khi hết lời.",
+     "source": "Slide 1",
+     "needsConfirmation": false
+    }
+   ]
+  }
+ ]
+}
