@@ -1,5 +1,7 @@
 # Brief: Video quy hoạch chung xã Diên Thọ đến năm 2050
 
+> **Việc cần làm ngay:** [Feedback ver 2](docs/feedback-ver-2.md) (24/12/2026).
+
 Cập nhật: 23/12/2026. Người quyết định: Luan.
 
 ## 1. Tóm tắt

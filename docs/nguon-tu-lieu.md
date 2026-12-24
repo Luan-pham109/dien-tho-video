@@ -12,7 +12,17 @@ Lấy từ file `other sources.txt`. Khung nào thiếu hình thì tìm ở đâ
 | YouTube - Nhịp Sống Diên Thọ | Tổng kết Đảng Uỷ Chuẩn | [Xem](https://www.youtube.com/watch?v=Uk4llbFWWE0) |
 | Kênh YouTube Nhịp Sống Diên Thọ | Cả kênh | [Mở kênh](https://youtube.com/@nhipsongdientho) |
 
-Các nguồn trên **đã được cấp quyền dùng** (Luan xác nhận 23/12/2026). Cột nội dung của video là tiêu đề trên YouTube, nhãn từng cảnh xem ở [footage-youtube.md](footage-youtube.md). Nên lấy file gốc từ chủ kênh nếu có, để hình nét hơn bản trên YouTube.
+Năm nguồn trên **đã được cấp quyền dùng** (Luan xác nhận 23/12/2026). Cột nội dung của video là tiêu đề trên YouTube, nhãn từng cảnh xem ở [footage-youtube.md](footage-youtube.md). Nên lấy file gốc từ chủ kênh nếu có, để hình nét hơn bản trên YouTube.
+
+## Nguồn thêm từ feedback ver 2
+
+Chi tiết: [feedback-ver-2.md](feedback-ver-2.md). Quyền dùng **chưa xác nhận**.
+
+| Nguồn | Dùng cho | Link |
+|---|---|---|
+| Google Drive | Mẫu style nhạc nền | [Mở file](https://drive.google.com/file/d/1NA9Wtc0s4aSQwjpDWh3aBQDQqfa-qac7/view) |
+| YouTube - Vikoda | Mỏ khoáng, sản xuất | [Xem](https://youtu.be/Txe8FL4M-bs) |
+| YouTube - VCN | Cụm công nghiệp Diên Thọ | [Xem](https://youtu.be/0cc2r1L-bQ8) |
 
 ## Nguồn tải ngoài
 
